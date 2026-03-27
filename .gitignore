@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.env
+venv/
+env/
+.venv/
+ASL_Env/
+.ipynb_checkpoints/
+
+# Local Dev and Throwaway Scripts
+setup_env.sh
+extract.py
+test_file.txt
+
+# Old Monolithic Notebooks and Data
+GPU_ASL_multimodel.ipynb
+*.csv
